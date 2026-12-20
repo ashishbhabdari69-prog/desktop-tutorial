@@ -1,0 +1,14 @@
+Category,Subgroup,Unemployment_Rate_Pct,Employed_Pct,LFPR_Pct,Data_Period,Source,Notes
+Overall,Both sexes (15+),12.6,32.4,37.1,2022/23,"NLSS IV (2022/23) Ch. 13, Table 13.9 & Sec. 13.5","4.7% of all 15+ are unemployed; 62.9% are outside the labour force (32.4 + 4.7 + 62.9 = 100%)."
+Age Group,15-24 (Youth),22.7,,,2022/23,"NLSS IV (2022/23) Ch. 13, Sec. 13.7, Table 13.13",Highest unemployment rate of all 4 age groups
+Age Group,25-44,,46.2,52.2,2022/23,"NLSS IV (2022/23) Ch. 13, Sec. 13.7, Table 13.13",Highest employed % and LFPR; verify direct unemployment %
+Age Group,45-64,8.0,,36.8,2022/23,"NLSS IV (2022/23) Ch. 13, Sec. 13.7, Table 13.13",Low unemployment and lower LFPR; verify direct employed %
+Age Group,65+,,7.8,8.5,2022/23,"NLSS IV (2022/23) Ch. 13, Sec. 13.7, Table 13.13",Lowest employed % and LFPR (mostly retired); verify direct unemployment %
+Sex,Male,11.3,,52.7,2022/23,"NLSS IV (2022/23) Ch. 13, Sec. 13.4, Table 13.9",National male rates
+Sex,Female,14.7,,24.4,2022/23,"NLSS IV (2022/23) Ch. 13, Sec. 13.4, Table 13.9",National female rates; 28.3 pt LFPR gap vs. male
+Province Highlight,Madhesh - Male,,,54.9,2022/23,"NLSS IV (2022/23) Ch. 13, Sec. 13.4",Above national male LFPR (52.7%)
+Province Highlight,Madhesh - Female,,,16.5,2022/23,"NLSS IV (2022/23) Ch. 13, Sec. 13.4",Largest provincial LFPR gender gap (38.4 pts)
+Analytical Domain,Urban Kathmandu Valley,,48.3,52.3,2022/23,"NLSS IV (2022/23) Ch. 13, Sec. 13.5, Table 13.10","Highest employed % and LFPR; implied unemployment ~7.6% (verify directly in table)"
+Province Highlight,Bagmati (Overall - Highest),,40.7,45.1,2022/23,"NLSS IV (2022/23) Ch. 13","Highest overall province employed % and LFPR; implied unemployment ~9.8%"
+Province Highlight,Bagmati (Ages 25-44),,57.8,63.2,2022/23,"NLSS IV (2022/23) Ch. 13","Strong prime-age driver; implied unemployment ~8.5%"
+Province Highlight,Sudurpashchim (Overall - Lowest),,24.4,27.9,2022/23,"NLSS IV (2022/23) Ch. 13","Lowest overall province employed % and LFPR; implied unemployment ~12.5%"

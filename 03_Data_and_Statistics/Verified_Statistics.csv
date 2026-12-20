@@ -1,0 +1,79 @@
+stat_id,theme,indicator,value,unit,period,geography,source_id,definition_note,status
+ST01,Unemployment,Youth unemployment rate (ages 15-24),22.7,% of youth labour force,2022/23,Nepal,S01,"Unemployed / labour force, ages 15-24, 7-day reference. ILO 19th ICLS.",verified_primary_text
+ST02,Unemployment,Overall unemployment rate (ages 15+),12.6,% of labour force,2022/23,Nepal,S01,Unemployed / labour force ages 15+.,verified_primary_text
+ST03,Unemployment,Unemployed as share of all persons 15+,4.7,% of population 15+,2022/23,Nepal,S01,Denominator is total population 15+ not labour force.,verified_primary_text
+ST04,Employment,Employed as share of persons 15+,32.4,% of population 15+,2022/23,Nepal,S01,Includes own-use production at work.,verified_primary_text
+ST05,Employment,Outside the labour force,62.9,% of population 15+,2022/23,Nepal,S01,"Students, unpaid carers, and own-use subsistence producers excluded under 19th ICLS.",verified_primary_text
+ST06,Employment,Labour force participation rate,37.1,% of population 15+,2022/23,Nepal,S01,Employed + unemployed over population 15+.,verified_primary_text
+ST07,Employment,Labour force participation rate (earlier survey),38.2,% of population 15+,2017/18,Nepal,S17,NLFS instrument - not directly comparable to ST06.,verified_secondary
+ST08,Unemployment,Unemployment rate (earlier survey),11.4,% of labour force,2017/18,Nepal,S17,NLFS instrument - not directly comparable to ST02.,verified_secondary
+ST09,Unemployment,Youth unemployment rate (earlier survey),23.9,% of youth labour force,2017/18,Nepal,S17,NLFS instrument.,verified_secondary
+ST10,Unemployment,Unemployment rate (earliest benchmark),4.9,% of labour force,1995/96,Nepal,S01,NLSS I benchmark quoted in NLSS IV.,verified_secondary
+ST11,Unemployment,Youth unemployment rate (earliest benchmark),7.3,% of youth labour force,1995/96,Nepal,S01,NLSS I benchmark quoted in NLSS IV.,verified_secondary
+ST12,Unemployment,Unemployment rate ages 25-44,11.5,% of labour force,2022/23,Nepal,S15,Secondary data story citing NLSS IV; table check pending.,pending_primary_check
+ST13,Unemployment,Unemployment rate ages 45-64,7.5,% of labour force,2022/23,Nepal,S15,"Secondary; project notebook recorded 8.0%. Discrepancy unresolved - see audit A05.",pending_primary_check
+ST14,Unemployment,Male unemployment rate,11.3,% of male labour force,2022/23,Nepal,S01,Table 13.9 as logged in project notebook.,verified_secondary
+ST15,Unemployment,Female unemployment rate,14.7,% of female labour force,2022/23,Nepal,S01,Table 13.9 as logged in project notebook.,verified_secondary
+ST16,Participation,Male labour force participation,52.7,% of males 15+,2022/23,Nepal,S01,Table 13.9.,verified_secondary
+ST17,Participation,Female labour force participation,24.4,% of females 15+,2022/23,Nepal,S01,Table 13.9.,verified_secondary
+ST18,Participation,Male labour force participation (Madhesh),54.9,% of males 15+ in province,2022/23,Madhesh Province,S01,Sec. 13.4.,verified_secondary
+ST19,Participation,Female labour force participation (Madhesh),16.5,% of females 15+ in province,2022/23,Madhesh Province,S01,Implies a 38.4 point gender gap.,verified_secondary
+ST20,Participation,Employment rate (Bagmati),40.7,% of population 15+,2022/23,Bagmati Province,S01,Highest of the seven provinces.,verified_secondary
+ST21,Participation,Labour force participation (Bagmati),45.1,% of population 15+,2022/23,Bagmati Province,S01,Highest of the seven provinces.,verified_secondary
+ST22,Participation,Employment rate (Sudurpashchim),24.4,% of population 15+,2022/23,Sudurpashchim Province,S01,Lowest of the seven provinces.,verified_secondary
+ST23,Participation,Labour force participation (Sudurpashchim),27.9,% of population 15+,2022/23,Sudurpashchim Province,S01,Lowest of the seven provinces.,verified_secondary
+ST24,Unemployment,Unemployment rate (Kathmandu Valley urban),7.6,% of labour force,2022/23,Kathmandu Valley,S15,Lowest analytical domain; implied and now corroborated.,verified_secondary
+ST25,Inequality,Unemployment rate poorest consumption quintile,17.2,% of labour force,2022/23,Nepal,S15,Quintile of household consumption.,pending_primary_check
+ST26,Inequality,Unemployment rate richest consumption quintile,8.5,% of labour force,2022/23,Nepal,S15,Quintile of household consumption.,pending_primary_check
+ST27,Education,Unemployment rate basic schooling only,18.1,% of labour force,2022/23,Nepal,S15,Upper-primary/lower-secondary category.,pending_primary_check
+ST28,Education,Unemployment rate bachelors degree or above,6.3,% of labour force,2022/23,Nepal,S15,Key counter-intuitive finding.,pending_primary_check
+ST29,Education,Outside labour force secondary educated (16+),52,% of that group,2022/23,Nepal,S08,World Bank Poverty and Equity Brief reading of NLSS IV.,verified_secondary
+ST30,Education,Outside labour force tertiary educated (16+),28,% of that group,2022/23,Nepal,S08,World Bank Poverty and Equity Brief.,verified_secondary
+ST31,Migration,Rural absentee rate,20,% of rural population absent,2022/23,Nepal,S15,Absent from household at survey.,pending_primary_check
+ST32,Migration,Kathmandu Valley absentee rate,8.7,% of valley population absent,2022/23,Kathmandu Valley,S15,Contrast with rural rate.,pending_primary_check
+ST33,Migration,Male absentees aged 15-29,56,% of male absentees,2022/23,Nepal,S15,Concentration of absence among the young.,pending_primary_check
+ST34,Remittances,Households receiving remittances,76.8,% of households,2022/23,Nepal,S01,Household-level receipt in previous 12 months.,verified_secondary
+ST35,Remittances,Average remittance per household,145093,NPR per year,2022/23,Nepal,S01,Up from NPR 15160 in 1995/96.,verified_secondary
+ST36,Remittances,Households receiving remittances (1995/96),23.4,% of households,1995/96,Nepal,S01,Long-run benchmark.,verified_secondary
+ST37,Migration,Labour approvals (total),771319,permits,2022/23,Nepal,S02,New + renewed; derived year split of the two-year total.,verified_secondary
+ST38,Migration,Labour approvals (total),741297,permits,2023/24,Nepal,S02,New 460102 + renewals 281195.,verified_primary_text
+ST39,Migration,Labour approvals (total),839266,permits,2024/25,Nepal,S03,New 505957 + renewals 333309; highest on record.,verified_secondary
+ST40,Migration,Labour approvals (total),792187,permits,2025/26,Nepal,S04,New 406404 + renewals 385783.,verified_secondary
+ST41,Migration,Renewal share of approvals,48.7,% of approvals,2025/26,Nepal,S04,Renewals rising as a share of all approvals.,verified_secondary
+ST42,Migration,New labour approvals 2008/09-2023/24,5700000,permits,2008/09-2023/24,Nepal,S02,Approximately 5.7 million; permits not persons.,verified_primary_text
+ST43,Migration,Share of new approvals to GCC and Malaysia,81.3,% of new approvals,2022/23-2023/24,Nepal,S02,Concentration of destinations.,verified_primary_text
+ST44,Migration,Women share of approvals,12.9,% of approvals,2023/24,Nepal,S02,Peak share recorded.,verified_primary_text
+ST45,Migration,Approvals to women (two-year total),152305,permits,2022/23-2023/24,Nepal,S02,New and renewed combined.,verified_primary_text
+ST46,Migration,Nepalis abroad (census count),2190592,persons,2021,Nepal,S02,Census 2021 absent population as reported in S02.,verified_primary_text
+ST47,Migration,Share of population abroad,7.5,% of population,2021,Nepal,S02,Census 2021.,verified_primary_text
+ST48,Migration,Migrants abroad aged 15-24,975312,persons,2021,Nepal,S02,Census 2021 age breakdown.,verified_primary_text
+ST49,Migration,Absentee estimate (household survey),3017235,persons,2022/23,Nepal,S02,NLSS 2022/23 estimate reported in Table 3.18 of S02 - higher than census count.,verified_primary_text
+ST50,Migration,Returnees per year,500000,persons,2022/23 & 2023/24,Nepal,S02,More than half a million each year; migration is circular.,verified_primary_text
+ST51,Migration,Study no-objection certificates (10 years),639148,certificates,to 2023/24,Nepal,S02,MoEST NOCs; education migration tracked separately from labour migration.,verified_primary_text
+ST52,Remittances,Remittance inflows,1445.32,NPR billion,2023/24,Nepal,S05,Gross workers remittances.,verified_primary_text
+ST53,Remittances,Remittance inflows,1723.27,NPR billion,2024/25,Nepal,S05,Up 19.2 percent.,verified_primary_text
+ST54,Remittances,Remittances in US dollars,12.64,USD billion,2024/25,Nepal,S05,Up 16.3 percent.,verified_primary_text
+ST55,Remittances,Remittance to GDP ratio,25.3,% of GDP,2023/24,Nepal,S06,NRB series.,verified_primary_text
+ST56,Remittances,Remittance to GDP ratio,28.2,% of GDP,2024/25,Nepal,S06,NRB Annual Report. Conflicts with S11 figure of 35.8% - see audit A06.,verified_primary_text
+ST57,Macroeconomy,Real GDP growth,1.98,% ,2022/23,Nepal,S05,NSO estimate.,verified_primary_text
+ST58,Macroeconomy,Real GDP growth,3.67,% ,2023/24,Nepal,S05,Revised estimate.,verified_primary_text
+ST59,Macroeconomy,Real GDP growth,4.61,% ,2024/25,Nepal,S05,Provisional estimate at producer prices.,verified_primary_text
+ST60,Wages,National minimum monthly wage,19550,NPR per month,from 2025-07-17,Nepal,S12,Basic 12170 + dearness 7380. Previous rate 17300 NPR.,verified_secondary
+ST61,Wages,Malaysia minimum monthly wage,1700,MYR per month,from 2025-02-01,Malaysia,S19,Applies to local and foreign workers equally.,verified_secondary
+ST62,Wages,Qatar minimum monthly wage,1000,QAR per month,from 2021-03-20,Qatar,S19,Plus food and accommodation allowances where not provided.,verified_secondary
+ST63,Policy,PMEP registrations,797725,persons,2024/25 (FY 2081/82),Nepal,S18,Registered unemployed across 736 local governments.,verified_secondary
+ST64,Policy,PMEP beneficiaries provided work,55151,persons,2024/25 (FY 2081/82),Nepal,S18,About 6.9 percent of registrants.,verified_secondary
+ST65,Policy,Average days of work provided per PMEP beneficiary,71.78,days,2024/25 (FY 2081/82),Nepal,S18,Ranges from 80 days in Bagmati to 49.14 in Madhesh.,verified_secondary
+ST66,Policy,Employment Service Centres not registering job vacancies,63,% of ESCs,2024-25,Nepal,S07,ILO assessment fieldwork Dec 2024-Jan 2025.,verified_secondary
+ST67,Policy,Employment Service Centres with no IT-based registration,51,% of ESCs,2024-25,Nepal,S07,ILO assessment.,verified_secondary
+ST68,Labour market,Youth unemployment (ILO modelled estimate),20.82,% of youth labour force,2024,Nepal,S09,Model-based; not directly comparable to ST01.,verified_secondary
+ST69,Labour market,Unemployment rate (ILO modelled estimate),10.71,% of labour force,2024,Nepal,S09,Model-based.,verified_secondary
+ST70,Labour market,Labour force participation (ILO modelled estimate),39.75,% of population 15+,2024,Nepal,S09,Model-based.,verified_secondary
+ST71,Labour market,Female labour force participation (ILO modelled estimate),27.65,% of females 15+,2024,Nepal,S09,Model-based.,verified_secondary
+ST72,Labour market,Male labour force participation (ILO modelled estimate),53.7,% of males 15+,2024,Nepal,S09,Model-based.,verified_secondary
+ST73,Labour market,Informal sector share of employment,62.2,% of employment,2017/18,Nepal,S17,Enterprise-based definition (informal sector).,verified_secondary
+ST74,Labour market,Informal employment share,84.6,% of employment,2024,Nepal,S08,Worker-based definition including agriculture - not comparable to ST73.,verified_secondary
+ST75,Demography,Working-age share of population,65.2,% of population,2025,Nepal,S02,Demographic dividend window.,verified_secondary
+ST76,Poverty,National poverty headcount rate,20.3,% of population,2022/23,Nepal,S08,Revised national poverty line NPR 72908 per person per year.,verified_secondary
+ST77,Migration,Migrant worker deaths abroad,1217,persons,Jul 2024-Apr 2025,Nepal,S02,"Reported in the migration policy literature; verify against Foreign Employment Board before citing.",pending_primary_check
+ST78,Labour market,Jobs needed by 2030 to hold employment rates steady,3300000,jobs,to 2030,Nepal,S10,Order-of-magnitude estimate; confirm in CEM body text.,pending_primary_check

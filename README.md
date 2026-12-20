@@ -1,78 +1,75 @@
-# Nepal Economics Research Project — Proposal 01
+# Youth Unemployment and Foreign Migration in Nepal
 
-**Youth Unemployment and Foreign Labour Migration in Nepal: Causes, Relationships and Possible Solutions**
+A secondary-research economics project for Grade 11, by **Ashish Bhandari**.
 
-- **Researcher:** Ashish (Grade 11 Student, Nepal)
-- **Research area:** Nepal
-- **Category:** Economics / Development Economics
-- **Level:** Beginner / Independent student research
-- **Timeline:** 10 weeks after examinations (with optional continuation in Grade 12)
+**Research question.** What is the relationship between youth unemployment and foreign labour migration in Nepal, and what does the structure of that relationship suggest about its causes?
 
-> **Core Research Principle:** Do not assume that unemployment is the only reason young Nepalis migrate abroad. Some migrate for higher education, better salaries, career development, family circumstances, or other reasons. Investigate what the evidence actually shows rather than starting with a conclusion.
+**Short answer.** They are related, but not in the way the question usually assumes. Youth unemployment is high (22.7 per cent) on a small labour force (about 26.5 per cent participation). Unemployment *falls* as education and income rise. Migration is driven less by joblessness than by the gap between what work pays here and what it pays abroad, by networks that lower the cost of leaving, and by a labour market that creates too few jobs for anyone — employed or not. Roughly 800,000 labour permits a year, and remittances at 28.2 per cent of GDP, are the visible result.
 
 ---
 
-## Central Research Question
+## Start here
 
-> What are the major economic, educational and employment-related factors contributing to youth unemployment and foreign migration in Nepal, and what measures could improve employment opportunities for young people?
-
-### Supporting Questions
-1. What is the current situation of youth unemployment in Nepal?
-2. What factors contribute to unemployment among young people?
-3. Why do young Nepalis seek employment opportunities abroad?
-4. How are domestic employment opportunities, education and skills connected to migration decisions?
-5. What practical measures could improve youth employment opportunities in Nepal?
-
----
-
-## Verified Baseline Evidence (Always Include the Year!)
-
-| Indicator | Figure | Period / Source | Important Caveat |
-|---|---|---|---|
-| Youth unemployment rate (ages 15–24) | **22.7%** | 2022/23 — NLSS IV (National Statistics Office) | Measures 2022/23, not Dec 2026. |
-| Overall unemployment rate (ages 15+) | **12.6%** | 2022/23 — NLSS IV (National Statistics Office) | Compare alongside underemployment & informal work. |
-| Foreign labour approvals (total combined) | **~1.51 million** (954,319 new + 558,297 renewed) | FY 2022/23 & 2023/24 — Nepal Labour Migration Report 2024 (MoLESS, published Nov 2025) | **Not** unique young migrants; includes renewals and excludes open-border migration to India, undocumented migration, and student visas. |
-
-*Note: These figures alone do not prove that unemployment causes migration. Investigating that relationship is the core of this study.*
-
-### Upcoming Reports to Watch (Useful for Grade 12 Updates)
-- **Fourth Nepal Labour Force Survey (NLFS-IV)** — NSO fieldwork runs ~Feb/Mar 2026 through **March 2027** (~18,000 households across all 7 provinces).
-- **Nepal Labour Migration Report 2026** — Covers FY 2024/25 and 2025/26 (in development by MoLESS/ILO/partners).
-
----
-
-## 10-Week Timeline (Post-Exam)
-
-| Period | Main Activity |
+| If you want | Read |
 |---|---|
-| Week 1 | Understand the research topic |
-| Week 2 | Read the NSO report |
-| Week 3 | Read labour migration reports |
-| Week 4 | Identify possible causes and research gaps |
-| Week 5 | Prepare research questions and methodology |
-| Week 6 | Collect secondary data |
-| Week 7 | Conduct small approved interviews or survey, if feasible |
-| Week 8 | Analyse information and prepare charts |
-| Week 9 | Develop recommendations |
-| Week 10 | Write and review the research paper |
+| The finished argument | `05_Research_Paper/Complete_Research_Paper.md` |
+| The numbers and where they come from | `03_Data_and_Statistics/Verified_Statistics.csv` + `Data_Dictionary.md` |
+| How the study was done, and what it cannot do | `04_Methodology/Research_Methodology.md` + `09_Research_Audit/Research_Limitations.md` |
+| What went wrong and what was corrected | `09_Research_Audit/Mistakes_and_Corrections.md` |
+| The slides | `07_Presentation/Presentation_Outline.md` (deck is in Google Slides) |
+| What is still unfinished | `COMPLETION_REPORT.md` |
 
 ---
 
-## Week 1 Research Checklist
+## Layout
 
-- [ ] Read the Executive Summary of *Nepal Living Standards Survey IV (2022/23)* *(optional quick skim now)*
-- [x] Read the Labour Market chapter (**Chapter 13**) — key age, sex, urban/rural & province data saved to `04_nlss_iv_data.csv`
-- [x] Write down **5 possible reasons** why young Nepalis might struggle to find suitable employment (refined in `02_research_notebook.md`)
+```
+00_Source_Documents_As_Received/   the original uploads, unedited
+01_Research_Proposal/              proposal and objectives (O1–O9)
+02_Literature_Review/              review by theme; source-by-source analysis
+03_Data_and_Statistics/            statistics register, data dictionary, charts, chart code
+04_Methodology/                    method, questionnaire, interview guide, templates, analysis plan
+05_Research_Paper/                 the paper, 23 sections
+06_Analysis/                       findings (F1–F10), critical analysis, recommendations
+07_Presentation/                   speaker outline for the 18-slide deck
+08_References/                     APA 7th reference list, source register
+09_Research_Audit/                 limitations, mistakes and corrections, QC report
+10_Research_Journal/               progress log, decision log
+```
+
+Files are the canonical copy. Datasets and documents live here in GitHub; the deck lives in Google Slides; project status is tracked in Notion.
 
 ---
 
-## Project Files
+## The three findings that matter
 
-- [01_proposal.md](./01_proposal.md) — Official starting research proposal + review checklist
-- [02_research_notebook.md](./02_research_notebook.md) — Evidence log, worked examples, and Week 1 notes
-- [03_sources_tracker.md](./03_sources_tracker.md) — Credible starting sources (cleaned URLs) and upcoming reports to monitor
-- [04_nlss_iv_data.csv](./04_nlss_iv_data.csv) — NLSS IV (2022/23) figures extracted from Chapter 13, ready for charting
-- [05_evidence_addendum.md](./05_evidence_addendum.md) — **Source verification log** (headline figures re-checked against the primary PDFs), newly confirmed figures, and definitional traps to avoid
-- [06_presentation_outline.md](./06_presentation_outline.md) — Slide-by-slide outline of the proposal presentation deck
+**1. The education story is the opposite of the expected one.** Unemployment is 18.1 per cent for people with basic schooling and 6.3 per cent for bachelor's degree holders. The graduate problem is not unemployment — 28 per cent of tertiary-educated young people are outside the labour force entirely. *(This is one of four figures still pending verification against the NLSS IV tables; see `Research_Limitations.md` L7.)*
 
-> **Method note:** Files `01`–`04` are the researcher's own logs and are kept as written. Figures added during source verification are held separately in `05` so that every number in the notebook can still be traced to a page Ashish read himself.
+**2. Migration is not mainly an unemployment response.** The province with the weakest labour-market outcomes (Sudurpashchim) sends among the fewest migrants, while provinces with better outcomes send more. Leaving requires capital, a network and a contact — the people who can afford to leave are not usually the ones with no work at all.
+
+**3. The state's employment machinery does not match jobs to people.** 63 per cent of Employment Service Centres register no vacancies. The Prime Minister's Employment Programme registered 797,725 people and put 55,151 into work — 6.9 per cent — for an average of 71.78 days.
+
+---
+
+## What is not here
+
+- **No primary data.** The survey of 20–30 young adults and the teacher interviews are designed, documented, and explicitly **not conducted**. They await teacher approval.
+- **No causal claim.** No Nepali dataset links a person's employment status before migration to the decision to migrate. The paper says so, and says what would be needed to fix it.
+- **No claim of review or publication.** Nothing here has been submitted, published or approved by any institution.
+
+---
+
+## Reproducing the charts
+
+```bash
+pip install matplotlib --break-system-packages
+cd 03_Data_and_Statistics && python3 make_charts.py
+```
+
+Reads `Verified_Statistics.csv`, writes `Charts/fig1`–`fig6` at 200 dpi.
+
+---
+
+## A note on how this was made
+
+Secondary research, statistical analysis and drafting were done with AI assistance, used as a research assistant and an editor. Every statistic was checked against its source and logged in the register with a verification status; four did not survive full verification and are flagged. The reasoning, the correction of the original hypothesis and the decision to declare the causal question unanswerable are the author's. `09_Research_Audit/` exists so a reader can judge the work on its evidence rather than on how it was produced.
